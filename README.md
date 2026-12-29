@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a397340-lean
 
 Standalone zero-import Lean `4.37.1` proof of the exact algebraic equivalence characterizing coprime consecutive terms in [OEIS A397340](https://oeis.org/A397340) ([google-deepmind/formal-conjectures#12849](https://github.com/google-deepmind/formal-conjectures/pull/12849)):
